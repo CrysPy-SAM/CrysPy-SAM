@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Satyam%20Mishra&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer&descAlignY=58&descSize=20" alt="Satyam Mishra" width="100%" />
 
-<h3>A passionate Developer building things for the web</h3>
+<h3>A passionate Developer building things for the web.</h3>
 
 <img src="https://img.shields.io/github/followers/CrysPy-SAM?label=Followers&style=for-the-badge&logo=github&color=0e75b6" alt="Followers" />
 <img src="https://komarev.com/ghpvc/?username=CrysPy-SAM&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile views" />
